@@ -20,3 +20,5 @@ Get every android projects tutorial with explained vocals, [Get Here.](https://w
 ## Ask anything you want to create, we will help in your projects
 
 [Ask for help](https://www.youtube.com/channel/UCapM6ocmEjKQCLAoIqXeFrQ?sub_confirmation=1)
+
+Thanks for your patience!
